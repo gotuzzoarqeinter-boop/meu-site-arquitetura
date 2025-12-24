@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Studio de Arquitetura</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Arquitetura que se vive</h1>
+  <p>Projetos imersivos em 360°</p>
+</section>
+
+<!-- 360 VIEW -->
+<section class="section-360">
+  <h2>Explore o projeto</h2>
+  <div id="viewer360"></div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+<script src="js/viewer360.js"></script>
+</body>
+</html>
