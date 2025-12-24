@@ -1,28 +1,143 @@
-body {
+* {
   margin: 0;
-  font-family: 'Inter', sans-serif;
-  background: #0f2a3a;
-  color: #ffffff;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
+body {
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#loader img {
+  width: 140px;
+  animation: fade 1.5s infinite;
+}
+
+@keyframes fade {
+  0% {opacity: .3;}
+  50% {opacity: 1;}
+  100% {opacity: .3;}
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.logo {
+  height: 42px;
+}
+
+#menu-btn {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* MENU */
+#menu {
+  position: fixed;
+  inset: 0;
+  background: #0f0f0f;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#menu a {
+  font-size: 42px;
+  margin: 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* HERO */
 .hero {
   height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-direction: column;
+  text-align: center;
 }
 
-.section-360 {
-  padding: 80px 20px;
-  background: linear-gradient(180deg, #0f2a3a, #10384f);
+.hero h1 {
+  font-size: 64px;
 }
 
-#viewer360 {
-  width: 100%;
-  max-width: 1200px;
-  height: 70vh;
-  margin: auto;
-  border-radius: 16px;
-  overflow: hidden;
+.hero p {
+  margin-top: 20px;
+  font-size: 18px;
+  opacity: .7;
+}
+
+/* SOBRE */
+.sobre {
+  padding: 120px 20%;
+  text-align: center;
+}
+
+/* PROJETOS */
+.projects {
+  display: flex;
+  height: 100vh;
+  overflow-x: scroll;
+}
+
+.project {
+  min-width: 100vw;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.project a {
+  position: absolute;
+  bottom: 60px;
+  left: 60px;
+  font-size: 32px;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* CONTATO */
+.contato {
+  padding: 120px;
+  text-align: center;
+}
+
+.contato a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 30px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* PROJETO */
+.projeto-info {
+  padding: 140px 20%;
+}
+
+#panorama {
+  height: 100vh;
 }
